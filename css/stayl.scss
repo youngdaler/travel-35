@@ -1,0 +1,207 @@
+.explore {
+
+       &__perent {
+              background-image: url(../img/img-cover.png);
+              height: 800px;
+              padding: 135px;
+
+              @media (max-width:600px) {
+                     padding: 20px;
+                     display: flex;
+                     justify-content: center;
+                     align-items: center;
+                     text-align: center;
+                     flex-direction: column;
+
+              }
+       }
+
+
+}
+
+
+.lorem {
+       &__child {
+              background: #F8F8F8;
+              width: 500px;
+              margin: 30px;
+
+              @media (max-width:1530px) {
+                     width: 100%;
+              }
+       }
+
+       &__perent {
+              @media (max-width:1530px) {
+                     display: flex;
+                     justify-content: center;
+                     align-items: center;
+                     text-align: center;
+                     flex-direction: column;
+              }
+       }
+}
+
+.world {
+       &__btn {
+              background: #FF715B;
+       }
+
+       &__perent {
+              @media (max-width:1530px) {
+                     display: flex;
+                     justify-content: center;
+                     align-items: center;
+                     text-align: center;
+                     flex-direction: column;
+              }
+       }
+}
+
+.travel {
+
+
+
+       &__parent {
+              margin-top: 250px;
+       }
+
+       &__child {
+              transform: translateY(-150px);
+       }
+
+       &__imfo {
+              position: relative;
+       }
+
+       &__perentimfo {
+              position: absolute;
+       }
+
+       &__btn {
+              background: #FF715B;
+              width: 250px;
+              height: 64pt;
+
+       }
+
+       &__img {
+              @media (max-width:660px) {
+                     width: 100%;
+              }
+       }
+}
+
+.women {
+
+       &__perent {
+              background: white;
+              box-shadow: 0px 20px 30px 0px #E3CACA4D;
+              padding: 60px;
+              text-align: center;
+              width: 600px;
+              margin-top: 100px;
+              margin-bottom: 0px;
+
+              @media (max-width:1530px) {
+                     width: 100%;
+              }
+
+       }
+
+       &__content {
+              @media (max-with:320px) {
+                     flex-direction: column;
+              }
+       }
+
+       &__child {
+              text-align: center;
+       }
+
+       &__childen {
+              padding: 0px 30px;
+       }
+
+
+}
+
+
+.download {
+
+
+       background: #A6F2F2;
+       position: relative;
+       margin: 50px 0;
+       height: 550px;
+
+       &__parent {
+              height: 550px;
+              padding-left: 50px;
+
+              @media (max-width) {
+                     flex-direction: column
+              }
+       }
+
+       &__img {
+              position: absolute;
+              right: 0px;
+              bottom: 0px;
+              width: 100%;
+       }
+}
+
+.travel {
+
+       &__parent {
+
+              @media (max-width: 1295px) {
+                     flex-direction: column;
+                     align-items: center;
+                     justify-content: center;
+                     text-align: center;
+              }
+       }
+
+       &__icon {
+              color: #FF715B;
+       }
+
+       &__title {
+              opacity: .5;
+       }
+
+       &__link {
+              list-style: none;
+              text-decoration: none;
+              color: black;
+              opacity: .5;
+              transition: all .3s ease;
+
+              &:hover {
+                     color: #FF715B;
+              }
+       }
+
+       &__input {
+              width: 300px;
+              height: 50px;
+       }
+
+       &__btn {
+              border: none;
+              background: #FF715B;
+              color: white;
+              width: 150px;
+              height: 50px;
+              transition: all .3s ease;
+              border-radius: 5px;
+
+              &:hover {
+                     background: white;
+                     color: black;
+                     box-shadow: 0 0 10px orange;
+              }
+       }
+}
